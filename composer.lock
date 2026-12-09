@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "7b946030828efd3862e1b0127ec531c6",
+    "content-hash": "5d755224fbce650c491f308b69f25c80",
     "packages": [
         {
             "name": "bacon/bacon-qr-code",
@@ -2935,16 +2935,16 @@
         },
         {
             "name": "lynxcms/admin",
-            "version": "v0.1.63",
+            "version": "v0.1.64",
             "source": {
                 "type": "git",
                 "url": "https://github.com/LynxCMS/admin.git",
-                "reference": "f5d826c31bc77db33d5eede5e92d79af212c8b51"
+                "reference": "4c94102372bff99cad7cf313578aeda0ff7f8ff1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/LynxCMS/admin/zipball/f5d826c31bc77db33d5eede5e92d79af212c8b51",
-                "reference": "f5d826c31bc77db33d5eede5e92d79af212c8b51",
+                "url": "https://api.github.com/repos/LynxCMS/admin/zipball/4c94102372bff99cad7cf313578aeda0ff7f8ff1",
+                "reference": "4c94102372bff99cad7cf313578aeda0ff7f8ff1",
                 "shasum": ""
             },
             "require": {
@@ -2976,14 +2976,14 @@
             ],
             "description": "Livewire admin for Lynx CMS.",
             "support": {
-                "source": "https://github.com/LynxCMS/admin/tree/v0.1.63"
+                "source": "https://github.com/LynxCMS/admin/tree/v0.1.64"
             },
-            "time": "2026-12-08T19:47:20+00:00",
-            "published-time": "2026-12-08T19:47:26+00:00"
+            "time": "2026-12-09T11:08:42+00:00",
+            "published-time": "2026-12-09T11:08:48+00:00"
         },
         {
             "name": "lynxcms/cache",
-            "version": "v0.1.63",
+            "version": "v0.1.64",
             "source": {
                 "type": "git",
                 "url": "https://github.com/LynxCMS/cache.git",
@@ -3022,14 +3022,14 @@
             ],
             "description": "Page cache for Lynx CMS: guest pages stored as HTML, served by the web server or before Laravel's session starts, and cleared when content changes.",
             "support": {
-                "source": "https://github.com/LynxCMS/cache/tree/v0.1.63"
+                "source": "https://github.com/LynxCMS/cache/tree/v0.1.64"
             },
             "time": "2026-12-08T19:27:35+00:00",
-            "published-time": "2026-12-08T19:47:19+00:00"
+            "published-time": "2026-12-09T11:08:36+00:00"
         },
         {
             "name": "lynxcms/contracts",
-            "version": "v0.1.63",
+            "version": "v0.1.64",
             "source": {
                 "type": "git",
                 "url": "https://github.com/LynxCMS/contracts.git",
@@ -3057,23 +3057,23 @@
             ],
             "description": "Interfaces and DTOs for Lynx CMS modules.",
             "support": {
-                "source": "https://github.com/LynxCMS/contracts/tree/v0.1.63"
+                "source": "https://github.com/LynxCMS/contracts/tree/v0.1.64"
             },
             "time": "2026-12-07T18:20:48+00:00",
-            "published-time": "2026-12-08T19:47:21+00:00"
+            "published-time": "2026-12-09T11:08:37+00:00"
         },
         {
             "name": "lynxcms/core",
-            "version": "v0.1.63",
+            "version": "v0.1.64",
             "source": {
                 "type": "git",
                 "url": "https://github.com/LynxCMS/core.git",
-                "reference": "f7c0e631c8d122ab7076767f3ebf7f8b79c00604"
+                "reference": "a9aec45b793aa63f2ca272b87f98314948a6efce"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/LynxCMS/core/zipball/f7c0e631c8d122ab7076767f3ebf7f8b79c00604",
-                "reference": "f7c0e631c8d122ab7076767f3ebf7f8b79c00604",
+                "url": "https://api.github.com/repos/LynxCMS/core/zipball/a9aec45b793aa63f2ca272b87f98314948a6efce",
+                "reference": "a9aec45b793aa63f2ca272b87f98314948a6efce",
                 "shasum": ""
             },
             "require": {
@@ -3084,7 +3084,7 @@
                 "league/commonmark": "^2.8",
                 "lynxcms/contracts": "self.version",
                 "php": "^8.5",
-                "symfony/html-sanitizer": "^8.1",
+                "symfony/html-sanitizer": "^8.1.12",
                 "symfony/yaml": "^7.4|^8.0"
             },
             "suggest": {
@@ -3115,14 +3115,14 @@
             ],
             "description": "Lynx CMS core: languages, fields, templates, pages, selectors and actions.",
             "support": {
-                "source": "https://github.com/LynxCMS/core/tree/v0.1.63"
+                "source": "https://github.com/LynxCMS/core/tree/v0.1.64"
             },
-            "time": "2026-12-07T18:52:55+00:00",
-            "published-time": "2026-12-08T19:47:22+00:00"
+            "time": "2026-12-08T19:50:38+00:00",
+            "published-time": "2026-12-09T11:08:38+00:00"
         },
         {
             "name": "lynxcms/forms",
-            "version": "v0.1.63",
+            "version": "v0.1.64",
             "source": {
                 "type": "git",
                 "url": "https://github.com/LynxCMS/forms.git",
@@ -3162,14 +3162,14 @@
             ],
             "description": "Forms for Lynx CMS: forms defined in code, Livewire rendering, submissions in the admin and notifications.",
             "support": {
-                "source": "https://github.com/LynxCMS/forms/tree/v0.1.63"
+                "source": "https://github.com/LynxCMS/forms/tree/v0.1.64"
             },
             "time": "2026-12-08T19:27:35+00:00",
-            "published-time": "2026-12-08T19:47:20+00:00"
+            "published-time": "2026-12-09T11:08:36+00:00"
         },
         {
             "name": "lynxcms/mcp",
-            "version": "v0.1.63",
+            "version": "v0.1.64",
             "source": {
                 "type": "git",
                 "url": "https://github.com/LynxCMS/mcp.git",
@@ -3205,14 +3205,14 @@
             ],
             "description": "MCP server for Lynx CMS, generated from the action registry.",
             "support": {
-                "source": "https://github.com/LynxCMS/mcp/tree/v0.1.63"
+                "source": "https://github.com/LynxCMS/mcp/tree/v0.1.64"
             },
             "time": "2026-11-19T18:57:44+00:00",
-            "published-time": "2026-12-08T19:47:19+00:00"
+            "published-time": "2026-12-09T11:08:38+00:00"
         },
         {
             "name": "lynxcms/media",
-            "version": "v0.1.63",
+            "version": "v0.1.64",
             "source": {
                 "type": "git",
                 "url": "https://github.com/LynxCMS/media.git",
@@ -3251,14 +3251,14 @@
             ],
             "description": "Images and files for Lynx CMS: per-page media fields, variations and admin uploads.",
             "support": {
-                "source": "https://github.com/LynxCMS/media/tree/v0.1.63"
+                "source": "https://github.com/LynxCMS/media/tree/v0.1.64"
             },
             "time": "2026-11-26T11:09:20+00:00",
-            "published-time": "2026-12-08T19:47:22+00:00"
+            "published-time": "2026-12-09T11:08:36+00:00"
         },
         {
             "name": "lynxcms/menus",
-            "version": "v0.1.63",
+            "version": "v0.1.64",
             "source": {
                 "type": "git",
                 "url": "https://github.com/LynxCMS/menus.git",
@@ -3296,14 +3296,14 @@
             ],
             "description": "Menu builder for Lynx CMS: multilingual menus stored as pages, rendered with any Blade view.",
             "support": {
-                "source": "https://github.com/LynxCMS/menus/tree/v0.1.63"
+                "source": "https://github.com/LynxCMS/menus/tree/v0.1.64"
             },
             "time": "2026-12-08T19:27:35+00:00",
-            "published-time": "2026-12-08T19:47:27+00:00"
+            "published-time": "2026-12-09T11:08:38+00:00"
         },
         {
             "name": "lynxcms/page-password",
-            "version": "v0.1.63",
+            "version": "v0.1.64",
             "source": {
                 "type": "git",
                 "url": "https://github.com/LynxCMS/page-password.git",
@@ -3341,14 +3341,14 @@
             ],
             "description": "Password-protected pages for Lynx CMS (pagePassword): a password set on a page locks it and the pages below it for visitors.",
             "support": {
-                "source": "https://github.com/LynxCMS/page-password/tree/v0.1.63"
+                "source": "https://github.com/LynxCMS/page-password/tree/v0.1.64"
             },
             "time": "2026-12-08T19:27:35+00:00",
-            "published-time": "2026-12-08T19:47:25+00:00"
+            "published-time": "2026-12-09T11:08:36+00:00"
         },
         {
             "name": "lynxcms/seo",
-            "version": "v0.1.63",
+            "version": "v0.1.64",
             "source": {
                 "type": "git",
                 "url": "https://github.com/LynxCMS/seo.git",
@@ -3388,14 +3388,14 @@
             ],
             "description": "SEO for Lynx CMS: meta and social tags, canonical links, robots rules and robots.txt, per template SEO fields.",
             "support": {
-                "source": "https://github.com/LynxCMS/seo/tree/v0.1.63"
+                "source": "https://github.com/LynxCMS/seo/tree/v0.1.64"
             },
             "time": "2026-12-08T19:02:17+00:00",
-            "published-time": "2026-12-08T19:47:22+00:00"
+            "published-time": "2026-12-09T11:08:38+00:00"
         },
         {
             "name": "lynxcms/sitemap",
-            "version": "v0.1.63",
+            "version": "v0.1.64",
             "source": {
                 "type": "git",
                 "url": "https://github.com/LynxCMS/sitemap.git",
@@ -3434,10 +3434,10 @@
             ],
             "description": "XML sitemaps for Lynx CMS: every published page in every language, split into parts past a limit set in config or the admin.",
             "support": {
-                "source": "https://github.com/LynxCMS/sitemap/tree/v0.1.63"
+                "source": "https://github.com/LynxCMS/sitemap/tree/v0.1.64"
             },
             "time": "2026-12-08T19:27:35+00:00",
-            "published-time": "2026-12-08T19:47:25+00:00"
+            "published-time": "2026-12-09T11:08:36+00:00"
         },
         {
             "name": "mallardduck/blade-lucide-icons",
@@ -9301,16 +9301,16 @@
         },
         {
             "name": "webmozart/assert",
-            "version": "2.5.1",
+            "version": "2.6.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/webmozarts/assert.git",
-                "reference": "e578132c01bd0c64108386ab20d8217cd175ddec"
+                "reference": "b0d359fa709f74e89a1bd1e83c502aed6209f4eb"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/webmozarts/assert/zipball/e578132c01bd0c64108386ab20d8217cd175ddec",
-                "reference": "e578132c01bd0c64108386ab20d8217cd175ddec",
+                "url": "https://api.github.com/repos/webmozarts/assert/zipball/b0d359fa709f74e89a1bd1e83c502aed6209f4eb",
+                "reference": "b0d359fa709f74e89a1bd1e83c502aed6209f4eb",
                 "shasum": ""
             },
             "require": {
@@ -9361,10 +9361,10 @@
             ],
             "support": {
                 "issues": "https://github.com/webmozarts/assert/issues",
-                "source": "https://github.com/webmozarts/assert/tree/2.5.1"
+                "source": "https://github.com/webmozarts/assert/tree/2.6.0"
             },
-            "time": "2026-11-15T13:41:13+00:00",
-            "published-time": "2026-11-15T13:41:42+00:00"
+            "time": "2026-12-09T11:00:09+00:00",
+            "published-time": "2026-12-09T11:00:28+00:00"
         }
     ],
     "packages-dev": [
