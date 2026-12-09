@@ -44,6 +44,14 @@ it('answers a search whose words come as a list', function (): void {
     $this->get('/search?q[]=beaver')->assertOk();
 });
 
+it('keeps quotes, backslashes and commas in a search as words', function (string $words): void {
+    $this->get('/search?q='.rawurlencode($words))->assertOk();
+})->with([
+    'a quote' => ['beaver "dam'],
+    'a backslash' => ['beaver\\'],
+    'a condition of its own' => ['beaver", include=all, title!="'],
+]);
+
 it('lists the team by role, founding partners first and paralegals last', function (): void {
     $this->get('/team')->assertOk()->assertSeeInOrder(['Castor Bélanger', 'Hélène Héron', 'Pascale Brochet', 'Darcy Libellule']);
 });

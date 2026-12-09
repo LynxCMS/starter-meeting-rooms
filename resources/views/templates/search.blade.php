@@ -3,13 +3,13 @@
     fun facts) in the visitor's language. Pages a visitor may not see, such as the staff's rooms,
     never show. Results are never stored by the page cache (SiteFeaturesSeeder).
 --}}
+@use('LynxCms\Core\Query\Selector')
 @php
     // A visitor can send an array (?q[]=x), which (string) would turn into an error.
     $query = request()->query('q');
     $query = is_string($query) ? trim(Str::limit($query, 100, '')) : '';
-    // Quotes would end the selector's value; words are what the index matches anyway.
-    $words = trim(preg_replace('/["\\\\]+/', ' ', $query) ?? '');
-    $results = $words === '' ? null : lynx()->pages->find('search*="'.$words.'", limit=30');
+    // bind() puts the words in the ? as one quoted value, so they can't add conditions of their own.
+    $results = $query === '' ? null : lynx()->pages->find(Selector::bind('search*=?, limit=30', [$query]));
 @endphp
 <x-layout :page="$page" :title="(string) $page->title" robots="noindex, follow">
     <x-page-header :title="$page->title">
