@@ -24,6 +24,9 @@ jobs:
           coverage: none
           tools: composer:v2
 
+      # Packagist counts every install. CI runs don't report theirs, so the counts show people's installs.
+      - run: composer config --global notify-on-install false
+
       # vendor/ from the last run with the same lock file, so composer install only checks it.
       - uses: actions/cache@v6
         with:
