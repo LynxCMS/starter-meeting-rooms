@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "616fafc7529b739b61ca8da605f201bd",
+    "content-hash": "2a6f996d78562deea08f46992189e87c",
     "packages": [
         {
             "name": "bacon/bacon-qr-code",
@@ -959,16 +959,16 @@
         },
         {
             "name": "guzzlehttp/guzzle",
-            "version": "8.8.0",
+            "version": "8.8.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/guzzle.git",
-                "reference": "e36dbec8b6ba03509000a76fbc4752a6a06feb19"
+                "reference": "fbc5dc33a2e3acbac915b72caa9a61340c4103e4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/e36dbec8b6ba03509000a76fbc4752a6a06feb19",
-                "reference": "e36dbec8b6ba03509000a76fbc4752a6a06feb19",
+                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/fbc5dc33a2e3acbac915b72caa9a61340c4103e4",
+                "reference": "fbc5dc33a2e3acbac915b72caa9a61340c4103e4",
                 "shasum": ""
             },
             "require": {
@@ -1066,7 +1066,7 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/guzzle/issues",
-                "source": "https://github.com/guzzle/guzzle/tree/8.8.0"
+                "source": "https://github.com/guzzle/guzzle/tree/8.8.1"
             },
             "funding": [
                 {
@@ -1082,8 +1082,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-15T23:26:41+00:00",
-            "published-time": "2026-12-15T23:27:11+00:00"
+            "time": "2026-12-17T00:46:46+00:00",
+            "published-time": "2026-12-17T00:48:01+00:00"
         },
         {
             "name": "guzzlehttp/promises",
@@ -1172,16 +1172,16 @@
         },
         {
             "name": "guzzlehttp/psr7",
-            "version": "3.6.2",
+            "version": "3.7.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/psr7.git",
-                "reference": "508025c8526a1b38b6a00e2323e574aeab168e48"
+                "reference": "97cc897a292daba6e5d89d864d9012edb8d2d2f4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/psr7/zipball/508025c8526a1b38b6a00e2323e574aeab168e48",
-                "reference": "508025c8526a1b38b6a00e2323e574aeab168e48",
+                "url": "https://api.github.com/repos/guzzle/psr7/zipball/97cc897a292daba6e5d89d864d9012edb8d2d2f4",
+                "reference": "97cc897a292daba6e5d89d864d9012edb8d2d2f4",
                 "shasum": ""
             },
             "require": {
@@ -1273,7 +1273,7 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/psr7/issues",
-                "source": "https://github.com/guzzle/psr7/tree/3.6.2"
+                "source": "https://github.com/guzzle/psr7/tree/3.7.0"
             },
             "funding": [
                 {
@@ -1289,8 +1289,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-15T23:17:36+00:00",
-            "published-time": "2026-12-15T23:18:28+00:00"
+            "time": "2026-12-17T02:59:12+00:00",
+            "published-time": "2026-12-17T02:59:37+00:00"
         },
         {
             "name": "guzzlehttp/uri-template",
@@ -1592,16 +1592,16 @@
         },
         {
             "name": "laravel/framework",
-            "version": "v13.47.0",
+            "version": "v13.48.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/laravel/framework.git",
-                "reference": "bc2c3c7b9b24767c9b70616a4071e4f007288797"
+                "reference": "f0d2a18ff7f856fc4b7a3a902af1829aa1b5c29f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/laravel/framework/zipball/bc2c3c7b9b24767c9b70616a4071e4f007288797",
-                "reference": "bc2c3c7b9b24767c9b70616a4071e4f007288797",
+                "url": "https://api.github.com/repos/laravel/framework/zipball/f0d2a18ff7f856fc4b7a3a902af1829aa1b5c29f",
+                "reference": "f0d2a18ff7f856fc4b7a3a902af1829aa1b5c29f",
                 "shasum": ""
             },
             "require": {
@@ -1821,8 +1821,8 @@
                 "issues": "https://github.com/laravel/framework/issues",
                 "source": "https://github.com/laravel/framework"
             },
-            "time": "2026-12-15T13:58:42+00:00",
-            "published-time": "2026-12-15T13:58:51+00:00"
+            "time": "2026-12-16T15:02:24+00:00",
+            "published-time": "2026-12-16T15:02:34+00:00"
         },
         {
             "name": "laravel/mcp",
@@ -2291,16 +2291,16 @@
         },
         {
             "name": "league/commonmark",
-            "version": "2.10.13",
+            "version": "2.10.15",
             "source": {
                 "type": "git",
                 "url": "https://github.com/thephpleague/commonmark.git",
-                "reference": "3c3d4c57b257654f0d582cc06585717b8bd1dd99"
+                "reference": "6834fd5fd833f721fdfe2786b91a06516a47acd9"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/thephpleague/commonmark/zipball/3c3d4c57b257654f0d582cc06585717b8bd1dd99",
-                "reference": "3c3d4c57b257654f0d582cc06585717b8bd1dd99",
+                "url": "https://api.github.com/repos/thephpleague/commonmark/zipball/6834fd5fd833f721fdfe2786b91a06516a47acd9",
+                "reference": "6834fd5fd833f721fdfe2786b91a06516a47acd9",
                 "shasum": ""
             },
             "require": {
@@ -2390,8 +2390,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-16T03:04:03+00:00",
-            "published-time": "2026-12-16T03:08:07+00:00"
+            "time": "2026-12-18T04:09:16+00:00",
+            "published-time": "2026-12-18T04:16:28+00:00"
         },
         {
             "name": "league/config",
@@ -2931,16 +2931,16 @@
         },
         {
             "name": "lynxcms/admin",
-            "version": "v0.1.67",
+            "version": "v0.1.68",
             "source": {
                 "type": "git",
                 "url": "https://github.com/LynxCMS/admin.git",
-                "reference": "dca3c17b424e4f4ec0e73efabfaa690a36318214"
+                "reference": "7d26977fdab12aba72b26461439bfac5fb8a284a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/LynxCMS/admin/zipball/dca3c17b424e4f4ec0e73efabfaa690a36318214",
-                "reference": "dca3c17b424e4f4ec0e73efabfaa690a36318214",
+                "url": "https://api.github.com/repos/LynxCMS/admin/zipball/7d26977fdab12aba72b26461439bfac5fb8a284a",
+                "reference": "7d26977fdab12aba72b26461439bfac5fb8a284a",
                 "shasum": ""
             },
             "require": {
@@ -2972,14 +2972,14 @@
             ],
             "description": "Livewire admin for Lynx CMS.",
             "support": {
-                "source": "https://github.com/LynxCMS/admin/tree/v0.1.67"
+                "source": "https://github.com/LynxCMS/admin/tree/v0.1.68"
             },
-            "time": "2026-12-16T14:56:29+00:00",
-            "published-time": "2026-12-16T14:56:35+00:00"
+            "time": "2026-12-18T14:50:59+00:00",
+            "published-time": "2026-12-18T14:51:06+00:00"
         },
         {
             "name": "lynxcms/cache",
-            "version": "v0.1.67",
+            "version": "v0.1.68",
             "source": {
                 "type": "git",
                 "url": "https://github.com/LynxCMS/cache.git",
@@ -3018,14 +3018,14 @@
             ],
             "description": "Page cache for Lynx CMS: guest pages stored as HTML, served by the web server or before Laravel's session starts, and cleared when content changes.",
             "support": {
-                "source": "https://github.com/LynxCMS/cache/tree/v0.1.67"
+                "source": "https://github.com/LynxCMS/cache/tree/v0.1.68"
             },
             "time": "2026-12-11T15:21:02+00:00",
-            "published-time": "2026-12-16T14:56:31+00:00"
+            "published-time": "2026-12-18T14:51:05+00:00"
         },
         {
             "name": "lynxcms/contracts",
-            "version": "v0.1.67",
+            "version": "v0.1.68",
             "source": {
                 "type": "git",
                 "url": "https://github.com/LynxCMS/contracts.git",
@@ -3053,23 +3053,23 @@
             ],
             "description": "Interfaces and DTOs for Lynx CMS modules.",
             "support": {
-                "source": "https://github.com/LynxCMS/contracts/tree/v0.1.67"
+                "source": "https://github.com/LynxCMS/contracts/tree/v0.1.68"
             },
             "time": "2026-12-07T18:20:48+00:00",
-            "published-time": "2026-12-16T14:56:30+00:00"
+            "published-time": "2026-12-18T14:51:10+00:00"
         },
         {
             "name": "lynxcms/core",
-            "version": "v0.1.67",
+            "version": "v0.1.68",
             "source": {
                 "type": "git",
                 "url": "https://github.com/LynxCMS/core.git",
-                "reference": "026c02ba0f745ac6e60cb46935a44f701c895436"
+                "reference": "1f303035ee9a0e687b72a9f85b2222c25224223a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/LynxCMS/core/zipball/026c02ba0f745ac6e60cb46935a44f701c895436",
-                "reference": "026c02ba0f745ac6e60cb46935a44f701c895436",
+                "url": "https://api.github.com/repos/LynxCMS/core/zipball/1f303035ee9a0e687b72a9f85b2222c25224223a",
+                "reference": "1f303035ee9a0e687b72a9f85b2222c25224223a",
                 "shasum": ""
             },
             "require": {
@@ -3111,23 +3111,23 @@
             ],
             "description": "Lynx CMS core: languages, fields, templates, pages, selectors and actions.",
             "support": {
-                "source": "https://github.com/LynxCMS/core/tree/v0.1.67"
+                "source": "https://github.com/LynxCMS/core/tree/v0.1.68"
             },
-            "time": "2026-12-10T18:11:31+00:00",
-            "published-time": "2026-12-16T14:56:31+00:00"
+            "time": "2026-12-17T17:29:29+00:00",
+            "published-time": "2026-12-18T14:51:13+00:00"
         },
         {
             "name": "lynxcms/forms",
-            "version": "v0.1.67",
+            "version": "v0.1.68",
             "source": {
                 "type": "git",
                 "url": "https://github.com/LynxCMS/forms.git",
-                "reference": "89dffadd85897624939afaaa4f920ec89b5da08a"
+                "reference": "c558edad85769dd60e4941cdf725258bf547026b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/LynxCMS/forms/zipball/89dffadd85897624939afaaa4f920ec89b5da08a",
-                "reference": "89dffadd85897624939afaaa4f920ec89b5da08a",
+                "url": "https://api.github.com/repos/LynxCMS/forms/zipball/c558edad85769dd60e4941cdf725258bf547026b",
+                "reference": "c558edad85769dd60e4941cdf725258bf547026b",
                 "shasum": ""
             },
             "require": {
@@ -3158,14 +3158,14 @@
             ],
             "description": "Forms for Lynx CMS: forms defined in code, Livewire rendering, submissions in the admin and notifications.",
             "support": {
-                "source": "https://github.com/LynxCMS/forms/tree/v0.1.67"
+                "source": "https://github.com/LynxCMS/forms/tree/v0.1.68"
             },
-            "time": "2026-12-08T19:27:35+00:00",
-            "published-time": "2026-12-16T14:56:30+00:00"
+            "time": "2026-12-18T14:18:02+00:00",
+            "published-time": "2026-12-18T14:51:07+00:00"
         },
         {
             "name": "lynxcms/mcp",
-            "version": "v0.1.67",
+            "version": "v0.1.68",
             "source": {
                 "type": "git",
                 "url": "https://github.com/LynxCMS/mcp.git",
@@ -3201,14 +3201,14 @@
             ],
             "description": "MCP server for Lynx CMS, generated from the action registry.",
             "support": {
-                "source": "https://github.com/LynxCMS/mcp/tree/v0.1.67"
+                "source": "https://github.com/LynxCMS/mcp/tree/v0.1.68"
             },
             "time": "2026-11-19T18:57:44+00:00",
-            "published-time": "2026-12-16T14:56:31+00:00"
+            "published-time": "2026-12-18T14:51:01+00:00"
         },
         {
             "name": "lynxcms/media",
-            "version": "v0.1.67",
+            "version": "v0.1.68",
             "source": {
                 "type": "git",
                 "url": "https://github.com/LynxCMS/media.git",
@@ -3248,14 +3248,14 @@
             ],
             "description": "Images and files for Lynx CMS: per-page media fields, variations and admin uploads.",
             "support": {
-                "source": "https://github.com/LynxCMS/media/tree/v0.1.67"
+                "source": "https://github.com/LynxCMS/media/tree/v0.1.68"
             },
             "time": "2026-12-16T14:46:29+00:00",
-            "published-time": "2026-12-16T14:56:30+00:00"
+            "published-time": "2026-12-18T14:51:03+00:00"
         },
         {
             "name": "lynxcms/menus",
-            "version": "v0.1.67",
+            "version": "v0.1.68",
             "source": {
                 "type": "git",
                 "url": "https://github.com/LynxCMS/menus.git",
@@ -3293,14 +3293,14 @@
             ],
             "description": "Menu builder for Lynx CMS: multilingual menus stored as pages, rendered with any Blade view.",
             "support": {
-                "source": "https://github.com/LynxCMS/menus/tree/v0.1.67"
+                "source": "https://github.com/LynxCMS/menus/tree/v0.1.68"
             },
             "time": "2026-12-10T16:32:14+00:00",
-            "published-time": "2026-12-16T14:56:29+00:00"
+            "published-time": "2026-12-18T14:51:00+00:00"
         },
         {
             "name": "lynxcms/page-password",
-            "version": "v0.1.67",
+            "version": "v0.1.68",
             "source": {
                 "type": "git",
                 "url": "https://github.com/LynxCMS/page-password.git",
@@ -3338,14 +3338,14 @@
             ],
             "description": "Password-protected pages for Lynx CMS (pagePassword): a password set on a page locks it and the pages below it for visitors.",
             "support": {
-                "source": "https://github.com/LynxCMS/page-password/tree/v0.1.67"
+                "source": "https://github.com/LynxCMS/page-password/tree/v0.1.68"
             },
             "time": "2026-12-08T19:27:35+00:00",
-            "published-time": "2026-12-16T14:56:29+00:00"
+            "published-time": "2026-12-18T14:51:06+00:00"
         },
         {
             "name": "lynxcms/seo",
-            "version": "v0.1.67",
+            "version": "v0.1.68",
             "source": {
                 "type": "git",
                 "url": "https://github.com/LynxCMS/seo.git",
@@ -3385,14 +3385,14 @@
             ],
             "description": "SEO for Lynx CMS: meta and social tags, canonical links, robots rules and robots.txt, per template SEO fields.",
             "support": {
-                "source": "https://github.com/LynxCMS/seo/tree/v0.1.67"
+                "source": "https://github.com/LynxCMS/seo/tree/v0.1.68"
             },
             "time": "2026-12-08T19:02:17+00:00",
-            "published-time": "2026-12-16T14:56:29+00:00"
+            "published-time": "2026-12-18T14:50:54+00:00"
         },
         {
             "name": "lynxcms/sitemap",
-            "version": "v0.1.67",
+            "version": "v0.1.68",
             "source": {
                 "type": "git",
                 "url": "https://github.com/LynxCMS/sitemap.git",
@@ -3431,23 +3431,23 @@
             ],
             "description": "XML sitemaps for Lynx CMS: every published page in every language, split into parts past a limit set in config or the admin.",
             "support": {
-                "source": "https://github.com/LynxCMS/sitemap/tree/v0.1.67"
+                "source": "https://github.com/LynxCMS/sitemap/tree/v0.1.68"
             },
             "time": "2026-12-08T19:27:35+00:00",
-            "published-time": "2026-12-16T14:56:29+00:00"
+            "published-time": "2026-12-18T14:51:00+00:00"
         },
         {
             "name": "mallardduck/blade-lucide-icons",
-            "version": "2.0.65",
+            "version": "2.0.66",
             "source": {
                 "type": "git",
                 "url": "https://github.com/mallardduck/blade-lucide-icons.git",
-                "reference": "cf2757e358a2b6063e845c60d30dd906c741f70a"
+                "reference": "24e8450a93847a61675502dcb162b141495e19b8"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/mallardduck/blade-lucide-icons/zipball/cf2757e358a2b6063e845c60d30dd906c741f70a",
-                "reference": "cf2757e358a2b6063e845c60d30dd906c741f70a",
+                "url": "https://api.github.com/repos/mallardduck/blade-lucide-icons/zipball/24e8450a93847a61675502dcb162b141495e19b8",
+                "reference": "24e8450a93847a61675502dcb162b141495e19b8",
                 "shasum": ""
             },
             "require": {
@@ -3492,10 +3492,10 @@
             ],
             "support": {
                 "issues": "https://github.com/mallardduck/blade-lucide-icons/issues",
-                "source": "https://github.com/mallardduck/blade-lucide-icons/tree/2.0.65"
+                "source": "https://github.com/mallardduck/blade-lucide-icons/tree/2.0.66"
             },
-            "time": "2026-12-16T10:54:45+00:00",
-            "published-time": "2026-12-16T10:54:50+00:00"
+            "time": "2026-12-18T03:48:08+00:00",
+            "published-time": "2026-12-18T03:48:13+00:00"
         },
         {
             "name": "monolog/monolog",
@@ -3605,16 +3605,16 @@
         },
         {
             "name": "nesbot/carbon",
-            "version": "3.15.2",
+            "version": "3.16.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/CarbonPHP/carbon.git",
-                "reference": "43b160763c066ffa86450b215fde6253e5c866b1"
+                "reference": "17cc63d03fd9ccef4e72e5c6f9bfe884f3d3467c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/CarbonPHP/carbon/zipball/43b160763c066ffa86450b215fde6253e5c866b1",
-                "reference": "43b160763c066ffa86450b215fde6253e5c866b1",
+                "url": "https://api.github.com/repos/CarbonPHP/carbon/zipball/17cc63d03fd9ccef4e72e5c6f9bfe884f3d3467c",
+                "reference": "17cc63d03fd9ccef4e72e5c6f9bfe884f3d3467c",
                 "shasum": ""
             },
             "require": {
@@ -3701,14 +3701,10 @@
                 {
                     "url": "https://opencollective.com/Carbon#sponsor",
                     "type": "opencollective"
-                },
-                {
-                    "url": "https://tidelift.com/subscription/pkg/packagist-nesbot-carbon?utm_source=packagist-nesbot-carbon&utm_medium=referral&utm_campaign=readme",
-                    "type": "tidelift"
                 }
             ],
-            "time": "2026-12-02T10:25:43+00:00",
-            "published-time": "2026-12-02T10:36:48+00:00"
+            "time": "2026-12-17T21:43:21+00:00",
+            "published-time": "2026-12-17T21:57:37+00:00"
         },
         {
             "name": "nette/schema",
