@@ -151,9 +151,26 @@ final class RoomsServiceProvider extends ServiceProvider
         app(EditorTabs::class)->add('calendar', 'Calendar feed', 'admin.calendar-feed', fn (Page $page): bool => (string) $page->template()->name === 'room' && $canManage());
         app(EditorTabs::class)->add('kiosk', 'Kiosk link', 'admin.kiosk-link', fn (Page $page): bool => (string) $page->template()->name === 'screen' && $canManage());
 
-        // The admin ships its CSS built; the app's admin views get their own utilities.
-        if (Vite::isRunningHot() || is_file(public_path('build/manifest.json'))) {
-            config(['lynx-admin.stylesheets' => [...Value::strings(config('lynx-admin.stylesheets', [])), Vite::asset('resources/css/admin.css')]]);
+        $this->addAdminStylesheet();
+    }
+
+    /**
+     * The admin ships its CSS built; the app's admin views get their own utilities. The link is a
+     * path: boot runs before the proxy's headers are trusted, so a full URL would say http behind
+     * HTTPS. It is added once, as a cached configuration already has it.
+     */
+    private function addAdminStylesheet(): void
+    {
+        if (! Vite::isRunningHot() && ! is_file(public_path('build/manifest.json'))) {
+            return;
+        }
+
+        $url = Vite::asset('resources/css/admin.css');
+        $stylesheet = Vite::isRunningHot() ? $url : (string) parse_url($url, PHP_URL_PATH);
+        $stylesheets = Value::strings(config('lynx-admin.stylesheets', []));
+
+        if (! in_array($stylesheet, $stylesheets, true)) {
+            config(['lynx-admin.stylesheets' => [...$stylesheets, $stylesheet]]);
         }
     }
 }
